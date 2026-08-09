@@ -1,3 +1,5 @@
+
+
 [![](https://jitpack.io/v/angelmmg90/AutoScrollContent.svg)](https://jitpack.io/#angelmmg90/AutoScrollContent) 
 [![](https://jitpack.io/v/angelmmg90/AutoScrollContent/month.svg)](https://jitpack.io/#angelmmg90/AutoScrollContent)
 [![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-AutoScrollContent-brightgreen.svg?style=flat)](https://android-arsenal.com/details/1/8364)
@@ -48,8 +50,9 @@ dependencies {
 
 ### Step 2. Add this code to your activity or else...
   
-```
-You must configure your recycler view
+```kotlin
+binding.rvAutoScrollContent.layoutManager = LinearLayoutManager(this)
+binding.rvAutoScrollContent.adapter = yourAdapter
 ```
   
 #### setLoop
@@ -66,7 +69,3 @@ It is possible to manually slide when swiping automatically
 ```kotlin
 binding.rvAutoScrollContent.setCanTouch(true)
 ```
-
-
- 
- 
